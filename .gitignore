@@ -1,0 +1,10 @@
+# Dokumen pesanan pelanggan
+uploads/documents/*
+!uploads/documents/.gitkeep
+
+# File rahasia
+.env
+
+# File sementara
+*.log
+*.tmp
